@@ -40,3 +40,5 @@ trap '__vsc_preexec_all "$_"' DEBUG
 __vsc_original_prompt_command=${PROMPT_COMMAND:-}
 echo hello PostgreSQL
 psql --username=freecodecamp --dbname=postgres
+ALTER TABLE second_table DROP COLUMN id
+psql --username=freecodecamp --dbname=second_database
