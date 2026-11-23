@@ -42,3 +42,6 @@ echo hello PostgreSQL
 psql --username=freecodecamp --dbname=postgres
 ALTER TABLE second_table DROP COLUMN id
 psql --username=freecodecamp --dbname=second_database
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+psql --username=freecodecamp --dbname=mario_database
